@@ -258,5 +258,18 @@
             "owner": "NemetschekAllplan",
             "repo": "plugin-coupler-erico-lenton"
         }
-    }
+    },
+    {
+        "uuid": "20185fef-7831-4419-bae9-782615c632d7",
+        "name": "Place Building",
+        "developer": "allplan-gmbh",
+        "descriptions": {
+            "eng": "PythonPart to create parametric building cubes in ALLPLAN",
+            "deu": "PythonPart zur Erstellung parametrischer Gebäudekörper in ALLPLAN"
+        },
+        "github": {
+            "owner": "AnkeNiedermaier",
+            "repo": "place-building-public"
+        }
+    }   
 ]
