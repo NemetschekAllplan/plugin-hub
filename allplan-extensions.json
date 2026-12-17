@@ -137,5 +137,15 @@
             "owner": "allplan-mkovac",
             "repo": "Multiple-sections"
         }
+    },
+    {
+        "uuid": "c1aa756a-0078-48e4-91b6-0598fd4655b6",
+        "name": "Sheet metal elements",
+        "developer": "allplan-cz",
+        "description": "PythonPart for creating 3D sheet-metal elements along a polyline.",
+        "github": {
+            "owner": "allplan-mkovac",
+            "repo": "sheet-metal-elements"
+        }
     }
 ]
