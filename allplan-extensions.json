@@ -245,5 +245,15 @@
             "owner": "AnkeNiedermaier",
             "repo": "bimq-connection-public"
         }
+    },
+    {
+        "uuid": "1ffc433f-ddfb-4425-8e45-80161498aa1f",
+        "name": "Baldinistudio Opisi",
+        "developer": "baldinistudio",
+        "description": "Wall layer label: lists the materials and thicknesses of all wall layers, including the room finishes on both sides",
+        "github": {
+            "owner": "GianmarcoBaldini",
+            "repo": "Allplan-Opisi"
+        }
     }
 ]
