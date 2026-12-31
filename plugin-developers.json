@@ -70,5 +70,23 @@
                 "eng"
             ]
         }
+    },
+    {
+        "id": "baldinistudio",
+        "name": "BALDINISTUDIO d.o.o.",
+        "address": {
+            "street": "Medveščak 12",
+            "city": "Zagreb",
+            "zip": "10000",
+            "country": "Croatia"
+        },
+        "homepage": "https://baldinistudio.hr",
+        "support": {
+            "email": "hotline@baldinistudio.hr",
+            "languages": [
+                "eng",
+                "hrv"
+            ]
+        }
     }
 ]
